@@ -1,0 +1,71 @@
+backend:
+  name: git-gateway
+  branch: main   # cambia in 'master' se il tuo repo usa master
+
+publish_mode: editorial_workflow
+media_folder: "uploads"     # default, non usata dalle collezioni sotto
+public_folder: "/uploads"
+
+site_url: "/"
+logo_url: "/images/logo_neon_purple.png"
+
+slug:
+  encoding: "ascii"
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: "store"
+    label: "Store (Prodotti)"
+    description: "Gestisci i prodotti del negozio"
+    files:
+      - label: "Prodotti"
+        name: "prodotti"
+        file: "data/store.json"
+        format: "json"
+        editor:
+          preview: false
+        # Le immagini di questa collezione vanno in /store
+        media_folder: "store"
+        public_folder: "/store"
+        fields:
+          - label: "Prodotti"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.price}}"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Titolo", name: "title", widget: "string" }
+              - { label: "Prezzo", name: "price", widget: "string", default: "€ 40" }
+              - { label: "Immagine", name: "image", widget: "image", allow_multiple: false }
+              - label: "Taglie"
+                name: "sizes"
+                widget: "list"
+                default: ["S","M","L","XL","XXL"]
+              - { label: "Testo WhatsApp", name: "whatsapp_text", widget: "string", default: "Ordine - Taglia:" }
+              - { label: "Nuovo (badge)", name: "new", widget: "boolean", default: false, required: false }
+
+  - name: "gallery"
+    label: "Galleria (Foto & Video)"
+    description: "Gestisci la galleria del sito"
+    files:
+      - label: "Galleria"
+        name: "galleria"
+        file: "data/gallery.json"
+        format: "json"
+        editor:
+          preview: false
+        # Le immagini di questa collezione vanno in /media
+        media_folder: "media"
+        public_folder: "/media"
+        fields:
+          - label: "Elementi"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.type}} - {{fields.alt}}{{fields.title}}"
+            fields:
+              - { label: "Tipo", name: "type", widget: "select", options: ["image","youtube"], default: "image" }
+              - { label: "Immagine (se type=image)", name: "src", widget: "image", required: false }
+              - { label: "Alt/Descrizione", name: "alt", widget: "string", required: false }
+              - { label: "YouTube ID (se type=youtube)", name: "id", widget: "string", required: false }
+              - { label: "Titolo (video)", name: "title", widget: "string", required: false }

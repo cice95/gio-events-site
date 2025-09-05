@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "type": "image",
+      "src": "media/sample1.jpg",
+      "alt": "Galleria 1"
+    },
+    {
+      "type": "image",
+      "src": "media/sample2.jpg",
+      "alt": "Galleria 2"
+    },
+    {
+      "type": "image",
+      "src": "media/sample3.jpg",
+      "alt": "Galleria 3"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "items": [
+    {
+      "id": "hoodie_neon_brain_piston",
+      "title": "Felpa Neon Skull Piston",
+      "price": "€ 40",
+      "image": "store/felpa_neon_brain_piston.jpg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "whatsapp_text": "Ordine Felpa Neon Skull Piston - Taglia:",
+      "new": true
+    },
+    {
+      "id": "hoodie_neon_crossbones",
+      "title": "Felpa Neon Skull Crossbones",
+      "price": "€ 40",
+      "image": "store/felpa_neon_skull_crossbones.jpg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "whatsapp_text": "Ordine Felpa Neon Skull Crossbones - Taglia:"
+    },
+    {
+      "id": "hoodie_sugar_skull_tools",
+      "title": "Felpa Sugar Skull Tools",
+      "price": "€ 40",
+      "image": "store/felpa_sugar_skull_tools.jpg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "whatsapp_text": "Ordine Felpa Sugar Skull Tools - Taglia:"
+    },
+    {
+      "id": "hoodie_viola_skull",
+      "title": "Felpa Viola Skull",
+      "price": "€ 40",
+      "image": "store/felpa_viola_skull.jpg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "whatsapp_text": "Ordine Felpa Viola Skull - Taglia:"
+    },
+    {
+      "id": "hoodie_bianca_pistone",
+      "title": "Felpa Bianca Pistone",
+      "price": "€ 40",
+      "image": "store/felpa_bianca_pistone.jpg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "whatsapp_text": "Ordine Felpa Bianca Pistone - Taglia:"
+    },
+    {
+      "id": "hoodie_bianca_brain",
+      "title": "Felpa Bianca Brain Pistone",
+      "price": "€ 40",
+      "image": "store/felpa_bianca_brain_pistone.jpg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "whatsapp_text": "Ordine Felpa Bianca Brain Pistone - Taglia:"
+    },
+    {
+      "id": "hoodie_nero_turchese",
+      "title": "Felpa Nera Turchese",
+      "price": "€ 40",
+      "image": "store/felpa_nero_turchese.jpg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "whatsapp_text": "Ordine Felpa Nera Turchese - Taglia:"
+    }
+  ]
+}
